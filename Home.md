@@ -1,5 +1,10 @@
 Welcome to the new home for tes3cmd wiki!
 
+## Latest News
+
+There is a new pre-release distribution for review: 
+[v0.40-pre-release-2 (with trial Windows .exe)](https://github.com/john-moonsugar/tes3cmd/releases/tag/v0.40-pre-release-2)
+
 ## Overview
 
 tes3cmd is a command line tool for the Elder Scrolls game Morrowind. It can examine plugins, modify them in various ways, and produce automatic patches, as for merging leveled lists. tes3cmd is written in Perl, and is extensible by writing little Perl snippets, giving you complete control over TES3 plugins.
