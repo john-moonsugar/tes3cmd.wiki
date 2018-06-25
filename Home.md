@@ -1,5 +1,9 @@
 Welcome to the new home for tes3cmd wiki!
 
+## Support
+
+I'm not working on tes3cmd, at least for now. You can still report issues to my email: john.moonsugar-at-gmail.com
+
 ## Latest News
 
 There is a new pre-release distribution for review: 
